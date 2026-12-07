@@ -10,16 +10,11 @@ searches, runs them against the live web through SerpApi, collects and
 deduplicates the evidence, and returns a structured answer with URL-provenance
 checks. Unknown citation URLs are flagged, not removed or verified.
 
+AI coding agents wrote most of this project's implementation.
+
 ## Demo
 
-Watch the ORBIT Search demonstration:
-
-[Watch the demo video](https://drive.google.com/file/d/1Dqts1IbtJBCVsi2bnr4z5Y0IWkfTvSvi/view?usp=drive_link)
-
-> `https://drive.google.com/file/d/1Dqts1IbtJBCVsi2bnr4z5Y0IWkfTvSvi/view?usp=drive_link` is a placeholder. The recorded MP4 exists in this repository
-> at `demo-video/ORBIT_Search_SerpApi_Hackathon_Demo.mp4` (2 minutes 1 second,
-> 1920×1080, narrated and subtitled) and has **not** been uploaded to a public
-> URL yet, so the link above does not resolve until it is hosted.
+[Demo production notes and rendering scripts](demo-video/README.md) document how the submission video was made. The rendered MP4 is excluded from version control.
 
 The demo walks one genuine research run end to end: entering a question, the
 planned sub-queries and per-query source counts returned by SerpApi, the source
@@ -350,8 +345,6 @@ text against the linked sources; synthesis uses snippets, not full pages.
   for multi-user production deployment; there is no authentication.
 - **No persistence** — research runs are stateless; nothing is stored
   between requests.
-- **Demo video not yet hosted** — the link in [Demo](#demo) is a placeholder
-  until the recorded MP4 is published to a public URL.
 
 ## Security notes
 
